@@ -1,0 +1,122 @@
+Multithreaded Banking System (C++)
+
+Overview:
+This project is a multithreaded banking system implemented in C++ that simulates real-world banking operations like deposit, withdraw, and balance check. Multiple threads act as users and operate on a shared bank account safely.
+
+Features:
+
+Dynamic user-driven operations
+
+Multithreading using std::thread
+
+Thread-safe operations using mutex
+
+Synchronization using condition_variable
+
+Exception handling for invalid inputs
+
+Simulates concurrent user requests
+
+Concepts Used:
+Multithreading:
+
+std::thread
+
+Dynamic thread creation
+
+join()
+
+Synchronization:
+
+std::mutex
+
+std::lock_guard
+
+std::unique_lock
+
+Condition Variables:
+
+cv.wait() for waiting
+
+cv.notify_all() for waking threads
+
+Exception Handling:
+
+try-catch
+
+throw invalid_argument
+
+OOP:
+
+Class: BankAccount
+
+Encapsulation of balance and operations
+
+How It Works:
+
+User enters number of requests
+
+For each request:
+
+Choose operation (1=deposit, 2=withdraw, 3=check balance)
+
+Enter amount if needed
+
+Each request is handled by a separate thread
+
+All threads operate on a shared account
+
+Mutex ensures safe updates
+
+Condition variable handles waiting for balance
+
+Technologies Used:
+
+C++
+
+Multithreading
+
+Synchronization
+
+Exception Handling
+
+OOP
+
+How to Run:
+Compile:
+g++ tempCodeRunnerFile.cpp -o app
+
+Run:
+./app
+(or in Windows: .git\app)
+
+Notes:
+
+Output may mix due to concurrent threads
+
+Withdraw waits if balance is insufficient
+
+Input is taken before execution for better behavior
+
+Learning Outcomes:
+
+Understanding race conditions
+
+Using mutex for thread safety
+
+Using condition_variable for coordination
+
+Practical multithreading implementation
+
+Future Improvements:
+
+Multiple accounts
+
+Account transfer (deadlock scenario)
+
+Thread pool implementation
+
+Transaction logging
+
+Author:
+Sukshith Alle
